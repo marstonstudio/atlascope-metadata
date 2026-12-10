@@ -1,0 +1,38 @@
+{
+  "type": "Feature",
+  "properties": {
+    "identifier": "concord-encampment-1859",
+    "publisherShort": "Encampment plan",
+    "year": "1859",
+    "bibliographicEntry": "_Massachusetts Encampment, Concord, September 7, 8, and 9, 1859_ (1859). Georeferenced in Allmaps by Jonathan Marston.",
+    "source": {
+      "type": "tilejson",
+      "url": "https://concordtiles.marstonstudio.com/concord-encampment-1859/tileset.json"
+    },
+    "catalogPermalink": "https://www.digitalcommonwealth.org/search/commonwealth:wd376332x",
+    "heldBy": [
+      "Leventhal Map & Education Center at the Boston Public Library"
+    ],
+    "sponsors": []
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [-71.391, 42.4688],
+        [-71.3942, 42.469],
+        [-71.3967, 42.4688],
+        [-71.3987, 42.4682],
+        [-71.401, 42.4671],
+        [-71.4009, 42.4624],
+        [-71.4005, 42.4562],
+        [-71.3959, 42.456],
+        [-71.3898, 42.4555],
+        [-71.39, 42.4592],
+        [-71.3902, 42.4622],
+        [-71.3904, 42.4687],
+        [-71.391, 42.4688]
+      ]
+    ]
+  }
+}
