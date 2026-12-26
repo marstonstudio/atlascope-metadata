@@ -23,7 +23,7 @@ Current instances are `boston` and `portland`.
 
 Each layer is a single GeoJSON `Feature`: properties first, then geometry, with one coordinate pair per line so geometry edits make readable diffs.
 
-- **Atlas layers** ([schema](schemas/atlas-layer.schema.json)) have a `Polygon` or `MultiPolygon` footprint and require `identifier`, `year`, `publisherShort`, `bibliographicEntry`, `source`, `catalogPermalink`, and `heldBy`. `sponsors`, `fallbackSubtitle`, and `plateGeometryFile` are optional.
+- **Atlas layers** ([schema](schemas/atlas-layer.schema.json)) have a `Polygon` or `MultiPolygon` footprint and require `identifier`, `year`, `publisherShort`, `bibliographicEntry`, `source`, `catalogPermalink`, and `heldBy`. `sponsors`, `fallbackSubtitle`, `plateGeometryFile`, `backgroundColor`, `backgroundOpacity`, and `outlineColor` are optional.
 - **Reference layers** ([schema](schemas/reference-layer.schema.json)) have `geometry: null` and `globalExtent: true`, and require `identifier`, `year`, `bibliographicEntry`, and `source`.
 
 Field notes:

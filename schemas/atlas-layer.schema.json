@@ -49,6 +49,22 @@
           "type": "string",
           "format": "uri",
           "description": "Optional, future: URL of a GeoJSON of the individual plate polygons that compose the volume."
+        },
+        "backgroundColor": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$",
+          "description": "Color shown in the glass and swipe views where the layer has no coverage. Black if absent."
+        },
+        "backgroundOpacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Opacity of backgroundColor. Fully opaque if absent."
+        },
+        "outlineColor": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$",
+          "description": "Color of a line drawn along the footprint in the glass and swipe views. No line if absent."
         }
       },
       "additionalProperties": false
