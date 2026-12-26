@@ -1,6 +1,6 @@
 import mapshaper from 'mapshaper';
 
-const EXTENTS_PRECISION = 0.00001;
+const EXTENTS_PRECISION = 0.000001;
 const DISSOLVED_PRECISION = 0.001;
 const DISSOLVED_SIMPLIFY = '30%';
 
