@@ -30,7 +30,7 @@ Field notes:
 
 - `year` is the year the layer *depicts*, not necessarily its publication year.
 - `source` is `{ "type": "tilejson" | "xyz", "url": "…" }`; add `"hidden": true` for a layer the app loads but does not list.
-- `bibliographicEntry` is Markdown.
+- `bibliographicEntry` is Markdown, and so are the optional `history` and `copyright`, which the layer info panel shows before and after it.
 - `heldBy` and `sponsors` are free text; there is no controlled vocabulary.
 - `plateGeometryFile` is a planned add-on: a URL to the polygons of the individual plates that make up a volume.
 
@@ -45,7 +45,7 @@ Identifiers must be unique within an instance.
 
 ## Coverage list
 
-`coverage-list.json` ([schema](schemas/coverage-list.schema.json)) is an array of `{ name, center: [lon, lat] }`, with optional `neighborhood` and `new` booleans. It is maintained by hand, including the `new` flags.
+`coverage-list.json` ([schema](schemas/coverage-list.schema.json)) is an array of `{ name, center: [lon, lat] }`, with optional `neighborhood` and `new` booleans and an optional `overlay`, the identifier of the layer to open there, and `zoom`, the zoom level to open at. It is maintained by hand, including the `new` flags.
 
 ## Manifest
 

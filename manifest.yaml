@@ -24,3 +24,15 @@ instances:
       volumeExtentsTopojson: extents/portland-volume-extents.topojson
       footprintsDissolved: extents/extents-dissolved.geojson
       coverageList: extents/coverage-list.json
+  - id: concord
+    name: Concord
+    directory: concord
+    deployUrl: http://localhost:5174
+    targets:
+      endpoint: null
+      region: null
+      bucket: null
+      volumeExtentsGeojson: null
+      volumeExtentsTopojson: null
+      footprintsDissolved: null
+      coverageList: null

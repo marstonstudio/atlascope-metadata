@@ -29,6 +29,8 @@
         },
         "fallbackSubtitle": { "$ref": "defs.schema.json#/$defs/fallbackSubtitle" },
         "bibliographicEntry": { "$ref": "defs.schema.json#/$defs/bibliographicEntry" },
+        "history": { "$ref": "defs.schema.json#/$defs/history" },
+        "copyright": { "$ref": "defs.schema.json#/$defs/copyright" },
         "source": { "$ref": "defs.schema.json#/$defs/source" },
         "catalogPermalink": {
           "type": "string",
@@ -44,6 +46,16 @@
           "type": "array",
           "items": { "$ref": "defs.schema.json#/$defs/sponsor" },
           "description": "Organizations credited with funding the digitization. Free text names."
+        },
+        "points": {
+          "type": "object",
+          "required": ["name", "url"],
+          "properties": {
+            "name": { "type": "string", "minLength": 1, "description": "Shown as \"… points displayed from <name>\". A \\n breaks the line there." },
+            "url": { "type": "string", "format": "uri", "description": "URL of a GeoJSON of Point features with a title, and optionally a url and links ([{label, url}])." }
+          },
+          "additionalProperties": false,
+          "description": "Optional points that belong to this layer, shown while it is open."
         },
         "plateGeometryFile": {
           "type": "string",

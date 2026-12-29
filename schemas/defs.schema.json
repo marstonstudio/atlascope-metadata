@@ -21,6 +21,16 @@
       "minLength": 1,
       "description": "Citation shown in the layer info panel. Markdown: italics for titles, links for credits."
     },
+    "history": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Optional text on the layer's history, shown above the citation in the layer info panel. Markdown."
+    },
+    "copyright": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Optional copyright status and credit line, shown at the end of the layer info panel. Markdown."
+    },
     "fallbackSubtitle": {
       "type": "string",
       "minLength": 1,

@@ -20,6 +20,8 @@
         "fallbackSubtitle": { "$ref": "defs.schema.json#/$defs/fallbackSubtitle" },
         "year": { "$ref": "defs.schema.json#/$defs/year" },
         "bibliographicEntry": { "$ref": "defs.schema.json#/$defs/bibliographicEntry" },
+        "history": { "$ref": "defs.schema.json#/$defs/history" },
+        "copyright": { "$ref": "defs.schema.json#/$defs/copyright" },
         "source": { "$ref": "defs.schema.json#/$defs/source" }
       },
       "additionalProperties": false

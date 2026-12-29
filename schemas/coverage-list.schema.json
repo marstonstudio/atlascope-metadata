@@ -26,6 +26,14 @@
       "new": {
         "type": "boolean",
         "description": "Flag the place as newly added in the combobox. Always set by hand."
+      },
+      "overlay": {
+        "type": "string",
+        "description": "Identifier of the layer to open when the place is chosen. Without it, the current layer stays."
+      },
+      "zoom": {
+        "type": "number",
+        "description": "Zoom level to open the place at. Without it, the viewer's usual zoom for places."
       }
     },
     "additionalProperties": false
