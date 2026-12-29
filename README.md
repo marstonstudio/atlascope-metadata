@@ -23,7 +23,7 @@ Current instances are `boston` and `portland`.
 
 Each layer is a single GeoJSON `Feature`: properties first, then geometry, with one coordinate pair per line so geometry edits make readable diffs.
 
-- **Atlas layers** ([schema](schemas/atlas-layer.schema.json)) have a `Polygon` or `MultiPolygon` footprint and require `identifier`, `year`, `publisherShort`, `bibliographicEntry`, `source`, `catalogPermalink`, and `heldBy`. `sponsors`, `fallbackSubtitle`, and `plateGeometryFile` are optional.
+- **Atlas layers** ([schema](schemas/atlas-layer.schema.json)) have a `Polygon` or `MultiPolygon` footprint and require `identifier`, `year`, `publisherShort`, `bibliographicEntry`, `source`, `catalogPermalink`, and `heldBy`. `sponsors`, `fallbackSubtitle`, `plateGeometryFile`, `backgroundColor`, `backgroundOpacity`, and `outlineColor` are optional.
 - **Reference layers** ([schema](schemas/reference-layer.schema.json)) have `geometry: null` and `globalExtent: true`, and require `identifier`, `year`, `bibliographicEntry`, and `source`.
 
 Field notes:
@@ -68,7 +68,7 @@ Leave `targets` values `null` until an instance is ready to publish; the publish
 | File | Target key | Contents |
 |---|---|---|
 | `volume-extents.geojson` | `volumeExtentsGeojson` | Archival bundle of every layer at full precision; reference layers last |
-| `volume-extents.topojson` | `volumeExtentsTopojson` | The file the app reads; coordinates rounded to 0.00001° (about 1 m) |
+| `volume-extents.topojson` | `volumeExtentsTopojson` | The file the app reads; coordinates rounded to 0.000001° (about 0.1 m) |
 | `extents-dissolved.geojson` | `footprintsDissolved` | All footprints dissolved into one `GeometryCollection`, simplified 30%, precision 0.001°; gates geocoder results |
 | `coverage-list.json` | `coverageList` | Copied from the instance directory, if present |
 
