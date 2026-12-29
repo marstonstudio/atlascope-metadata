@@ -1,0 +1,242 @@
+[
+  {
+    "name": "1859 Encampment",
+    "center": [
+      -71.395,
+      42.4644
+    ],
+    "overlay": "concord-encampment-1859",
+    "zoom": 16
+  },
+  {
+    "name": "Annursnac Hill",
+    "center": [
+      -71.3947,
+      42.4777
+    ],
+    "overlay": "concord-walling-1852",
+    "zoom": 16
+  },
+  {
+    "name": "Barrett Farm",
+    "center": [
+      -71.3808,
+      42.4729
+    ],
+    "overlay": "concord-walling-1852",
+    "zoom": 16
+  },
+  {
+    "name": "Boston Harness Company",
+    "center": [
+      -71.3894,
+      42.4565
+    ]
+  },
+  {
+    "name": "Concord Depot",
+    "center": [
+      -71.3575,
+      42.4566
+    ]
+  },
+  {
+    "name": "Concord Public Library",
+    "center": [
+      -71.3533,
+      42.4588
+    ]
+  },
+  {
+    "name": "Concord Reformatory",
+    "center": [
+      -71.3956,
+      42.4663
+    ]
+  },
+  {
+    "name": "Damon Mill",
+    "center": [
+      -71.4093,
+      42.453
+    ]
+  },
+  {
+    "name": "Egg Rock",
+    "center": [
+      -71.3584,
+      42.4651
+    ]
+  },
+  {
+    "name": "Emerson Hospital",
+    "center": [
+      -71.3763,
+      42.4511
+    ],
+    "overlay": "concord-sanborn-1918",
+    "zoom": 17.5
+  },
+  {
+    "name": "Emerson House",
+    "center": [
+      -71.3434,
+      42.4577
+    ]
+  },
+  {
+    "name": "Fairhaven Bay",
+    "center": [
+      -71.3547,
+      42.4258
+    ],
+    "overlay": "concord-walling-1852",
+    "zoom": 16
+  },
+  {
+    "name": "Great Meadows",
+    "center": [
+      -71.3308,
+      42.4775
+    ],
+    "overlay": "concord-hales-1830",
+    "zoom": 15
+  },
+  {
+    "name": "Meriam's Corner",
+    "center": [
+      -71.3245,
+      42.4593
+    ],
+    "overlay": "concord-centennial-1875",
+    "zoom": 17
+  },
+  {
+    "name": "Middlesex School",
+    "center": [
+      -71.3677,
+      42.4984
+    ],
+    "overlay": "concord-sanborn-1918",
+    "zoom": 17
+  },
+  {
+    "name": "Monument Square",
+    "center": [
+      -71.3489,
+      42.4605
+    ]
+  },
+  {
+    "name": "Nashawtuc Hill",
+    "center": [
+      -71.3655,
+      42.4636
+    ],
+    "zoom": 16
+  },
+  {
+    "name": "Nine Acre Corner",
+    "center": [
+      -71.3717,
+      42.4213
+    ],
+    "overlay": "concord-walling-1852",
+    "zoom": 16
+  },
+  {
+    "name": "Old Manse",
+    "center": [
+      -71.3491,
+      42.4683
+    ]
+  },
+  {
+    "name": "Old North Bridge",
+    "center": [
+      -71.3506,
+      42.469
+    ],
+    "overlay": "concord-centennial-1875",
+    "zoom": 17
+  },
+  {
+    "name": "Orchard House",
+    "center": [
+      -71.3351,
+      42.459
+    ]
+  },
+  {
+    "name": "Punkatasset Hill",
+    "center": [
+      -71.3471,
+      42.4814
+    ],
+    "overlay": "concord-walling-1852",
+    "zoom": 16
+  },
+  {
+    "name": "Sleepy Hollow Cemetery",
+    "center": [
+      -71.343,
+      42.4645
+    ]
+  },
+  {
+    "name": "Thoreau Birthplace",
+    "center": [
+      -71.3158,
+      42.4691
+    ],
+    "overlay": "concord-walling-1852",
+    "zoom": 16
+  },
+  {
+    "name": "Thoreau-Alcott House",
+    "center": [
+      -71.3579,
+      42.4586
+    ]
+  },
+  {
+    "name": "Walden Pond",
+    "center": [
+      -71.34,
+      42.4391
+    ],
+    "overlay": "concord-walling-1852",
+    "zoom": 16
+  },
+  {
+    "name": "Warner's Pond",
+    "center": [
+      -71.4031,
+      42.4619
+    ],
+    "zoom": 16
+  },
+  {
+    "name": "West Concord Depot",
+    "center": [
+      -71.393,
+      42.4569
+    ]
+  },
+  {
+    "name": "White Pond",
+    "center": [
+      -71.3912,
+      42.4271
+    ],
+    "overlay": "concord-walling-1852",
+    "zoom": 16
+  },
+  {
+    "name": "Wright Tavern",
+    "center": [
+      -71.3487,
+      42.4601
+    ]
+  }
+]

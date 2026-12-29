@@ -1,0 +1,17 @@
+{
+  "type": "Feature",
+  "properties": {
+    "identifier": "massgis-orthos-2021",
+    "globalExtent": true,
+    "year": 2021,
+    "fallbackSubtitle": "Aerial Imagery",
+    "history": "These photographs show Concord from the air in 2021, for comparison with the historic maps. They have been corrected so that they can be measured like a map.",
+    "bibliographicEntry": "The [MassGIS 2021 Aerial Imagery](https://www.mass.gov/info-details/massgis-data-2021-aerial-imagery) was published by the Bureau of Geographic Information (MassGIS), Commonwealth of Massachusetts, Executive Office of Technology and Security Services.",
+    "copyright": "These photographs are public records of the Commonwealth of Massachusetts. MassGIS allows its data to be reused freely, with credit.",
+    "source": {
+      "type": "xyz",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/orthos2021/MapServer/tile/{z}/{y}/{x}"
+    }
+  },
+  "geometry": null
+}

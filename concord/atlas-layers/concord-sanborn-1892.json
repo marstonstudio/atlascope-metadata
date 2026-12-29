@@ -1,0 +1,172 @@
+{
+  "type": "Feature",
+  "properties": {
+    "identifier": "concord-sanborn-1892",
+    "publisherShort": "Sanborn",
+    "year": "1892",
+    "history": "Five years after the first Sanborn map, this edition adds a second sheet for Concord Junction, now West Concord, where railroads crossed and factories had grown up. It shows Warner's pail factory, the Boston Harness Company, opened in 1890, and buildings of the Damon Manufacturing Company. Insurers wanted to know what each factory made and how it was heated and lit, so the notes beside the buildings are a record of the work done there. Yellow means wood, red means brick and blue means stone.",
+    "bibliographicEntry": "The [_Sanborn Fire Insurance Map from Concord, Middlesex County, Massachusetts_](https://www.loc.gov/item/sanborn03711_002/) was published by the Sanborn-Perris Map Co. in 1892. This layer uses sheets [1](https://www.loc.gov/resource/g3764cm.g037111892/?sp=1) and [2](https://www.loc.gov/resource/g3764cm.g037111892/?sp=2).  \nIt was georeferenced in [Allmaps](https://viewer.allmaps.org/?url=https%3A%2F%2Fdata.concordmapbook.org%2Fallmaps%2Fconcord-sanborn-1892.json) by Jonathan Marston, with the Grant Street inset and the three panels of sheet 2 placed separately.\n\nThe [Library of Congress](https://guides.loc.gov/fire-insurance-maps/sanborn-interpreting) explains how to read Sanborn maps, and the [Town of Concord](https://concordma.gov/DocumentCenter/View/38980/A-Brief-History-of-West-Concord-Industry) tells the history of West Concord's factories.",
+    "copyright": "This map was published in 1892 and is in the public domain. A US copyright from that time could last at most 56 years, and this map's copyright ended by 1948. The U.S. Copyright Office explains [how long copyright lasts](https://www.copyright.gov/circs/circ15a.pdf). The Library of Congress says its online Sanborn maps are \"in the public domain\" and \"free to use and reuse.\" Please credit the [Library of Congress, Geography and Map Division, Sanborn Maps Collection](https://www.loc.gov/collections/sanborn-maps/).",
+    "source": {
+      "type": "tilejson",
+      "url": "https://data.concordmapbook.org/tiles/concord-sanborn-1892/tileset.json"
+    },
+    "catalogPermalink": "https://www.loc.gov/item/sanborn03711_002/",
+    "heldBy": [
+      "Library of Congress"
+    ],
+    "sponsors": [],
+    "backgroundColor": "#edebe1",
+    "backgroundOpacity": 0.6,
+    "outlineColor": "#3c2d1e"
+  },
+  "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+      [
+        [
+          [
+            -71.409256,
+            42.452809
+          ],
+          [
+            -71.410673,
+            42.451787
+          ],
+          [
+            -71.412293,
+            42.453011
+          ],
+          [
+            -71.410848,
+            42.454037
+          ],
+          [
+            -71.409256,
+            42.452809
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            -71.359107,
+            42.456353
+          ],
+          [
+            -71.358327,
+            42.456936
+          ],
+          [
+            -71.357032,
+            42.455913
+          ],
+          [
+            -71.357816,
+            42.455348
+          ],
+          [
+            -71.359107,
+            42.456353
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            -71.390359,
+            42.456019
+          ],
+          [
+            -71.390085,
+            42.457487
+          ],
+          [
+            -71.388296,
+            42.457323
+          ],
+          [
+            -71.388572,
+            42.45585
+          ],
+          [
+            -71.390359,
+            42.456019
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            -71.394952,
+            42.456477
+          ],
+          [
+            -71.395236,
+            42.456457
+          ],
+          [
+            -71.398914,
+            42.458409
+          ],
+          [
+            -71.39894,
+            42.458484
+          ],
+          [
+            -71.397848,
+            42.459627
+          ],
+          [
+            -71.3939,
+            42.457565
+          ],
+          [
+            -71.394952,
+            42.456477
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            -71.346253,
+            42.459553
+          ],
+          [
+            -71.349413,
+            42.457896
+          ],
+          [
+            -71.349439,
+            42.457888
+          ],
+          [
+            -71.351542,
+            42.4601
+          ],
+          [
+            -71.349997,
+            42.460901
+          ],
+          [
+            -71.350648,
+            42.461582
+          ],
+          [
+            -71.348939,
+            42.462483
+          ],
+          [
+            -71.346198,
+            42.459661
+          ],
+          [
+            -71.346253,
+            42.459553
+          ]
+        ]
+      ]
+    ]
+  }
+}

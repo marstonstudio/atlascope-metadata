@@ -1,0 +1,84 @@
+{
+  "type": "Feature",
+  "properties": {
+    "identifier": "concord-sanborn-1887",
+    "publisherShort": "Sanborn",
+    "year": "1887",
+    "history": "Sanborn maps were made for fire insurance companies, which used them to judge the risk of each building. Yellow means wood, red means brick and blue means stone, and the numbers count the stories. This is the oldest Sanborn map of Concord in the Library of Congress. Its single sheet covers the Milldam, Monument Square and the buildings around them, with a small inset for Grant Street beside the railroad. The seal lists the town's defenses against fire: one hand engine and one hose carriage.",
+    "bibliographicEntry": "The [_Sanborn Fire Insurance Map from Concord, Middlesex County, Massachusetts_](https://www.loc.gov/item/sanborn03711_001/) was published by the Sanborn Map & Publishing Co. in 1887. This layer uses sheet [1](https://www.loc.gov/resource/g3764cm.g037111887/?sp=1).  \nIt was georeferenced in [Allmaps](https://viewer.allmaps.org/?url=https%3A%2F%2Fannotations.allmaps.org%2Fimages%2F3a95ff5d46de844b) by Jonathan Marston, with the Grant Street inset placed separately.\n\nThe [Library of Congress](https://guides.loc.gov/fire-insurance-maps/sanborn-interpreting) explains how to read Sanborn maps.",
+    "copyright": "This map was published in 1887 and is in the public domain. A US copyright from that time could last at most 56 years, and this map's copyright ended by 1943. The U.S. Copyright Office explains [how long copyright lasts](https://www.copyright.gov/circs/circ15a.pdf). The Library of Congress says its online Sanborn maps are \"in the public domain\" and \"free to use and reuse.\" Please credit the [Library of Congress, Geography and Map Division, Sanborn Maps Collection](https://www.loc.gov/collections/sanborn-maps/).",
+    "source": {
+      "type": "tilejson",
+      "url": "https://data.concordmapbook.org/tiles/concord-sanborn-1887/tileset.json"
+    },
+    "catalogPermalink": "https://www.loc.gov/item/sanborn03711_001/",
+    "heldBy": [
+      "Library of Congress"
+    ],
+    "sponsors": [],
+    "backgroundColor": "#eae9e0",
+    "backgroundOpacity": 0.6,
+    "outlineColor": "#3c2d1e"
+  },
+  "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+      [
+        [
+          [
+            -71.358301,
+            42.45688
+          ],
+          [
+            -71.357031,
+            42.455913
+          ],
+          [
+            -71.357814,
+            42.455352
+          ],
+          [
+            -71.359075,
+            42.456334
+          ],
+          [
+            -71.358301,
+            42.45688
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            -71.34621,
+            42.459647
+          ],
+          [
+            -71.349401,
+            42.457967
+          ],
+          [
+            -71.351512,
+            42.460094
+          ],
+          [
+            -71.350003,
+            42.460887
+          ],
+          [
+            -71.350651,
+            42.46155
+          ],
+          [
+            -71.348977,
+            42.462459
+          ],
+          [
+            -71.34621,
+            42.459647
+          ]
+        ]
+      ]
+    ]
+  }
+}
