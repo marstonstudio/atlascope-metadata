@@ -4,7 +4,7 @@
     "identifier": "concord-usgs-1950",
     "publisherShort": "USGS",
     "year": "1950",
-    "history": "The U.S. Geological Survey made these maps to show the shape of the land as well as what stood on it. Brown contour lines join points of equal height, green marks the woods, blue marks water and marsh, and small black squares are houses and other buildings.\n\nRoute 2 already passes south of the village as a four-lane road, and a rotary stands beside the Concord Reformatory. Around White Pond, in the southwest of the town, small buildings crowd the shore. Many began as summer cottages, on tiny lots sold from about 1930.\n\nMuch of the land between White Pond and Nine Acre Corner is still open, where the 1987 map shows streets of houses. This was farming country, known around 1900 for vegetables grown in greenhouses. At the eastern edge are the runways of the airfield that the 1987 map names Hanscom Field. The state legislature voted in 1941 to buy farmland for it.",
+    "history": "The U.S. Geological Survey made these maps to show the shape of the land as well as what stood on it. Brown contour lines join points of equal height, green marks the woods, blue marks water and marsh, and small black squares are houses and other buildings.\n\nRoute 2 already passes south of the village as a four-lane road, and a rotary stands beside the Concord Reformatory. Around White Pond, in the southwest of the town, small buildings crowd the shore. Many began as summer cottages, on tiny lots sold from about 1930.\n\nMuch of the land between White Pond and Nine Acre Corner is still open, where the 1987 map shows streets of houses. This was farming country, known around 1900 for vegetables grown in greenhouses. At the eastern edge are the runways of Bedford Airport, which the 1987 map names Hanscom Field. The state legislature voted in 1941 to buy farmland for it.",
     "bibliographicEntry": "The topographic maps [_Concord_, _Maynard_, _Billerica_ and _Westford, Massachusetts_](https://ngmdb.usgs.gov/topoview/) were published by the U.S. Geological Survey in 1950 at a scale of 1:24,000. They were surveyed from 1939 to 1942 and revised in 1950.  \nThey were georeferenced in [Allmaps](https://viewer.allmaps.org/?url=https%3A%2F%2Fdata.concordmapbook.org%2Fallmaps%2Fconcord-usgs-1950.json) by Jonathan Marston.\n\nThe [U.S. Geological Survey](https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf) explains how to read the symbols on its maps.\n\nThe forms below are records of historic places, written for the Massachusetts Historical Commission or the National Register of Historic Places. The Concord Free Public Library has put them online, and each link opens the scanned form at the page that tells the history.  \nThe form on [White Pond, page 3](https://www.sc.concordlibrary.org/files/original/28/3912/White_Pond_Area.pdf#page=3), tells how the cottages were built.  \nThe form on [Nine Acre Corner, page 3](https://www.sc.concordlibrary.org/files/original/28/3913/Nine_Acre_Corner.pdf#page=3), describes the farms and greenhouses.\n\nWikipedia has articles on [Route 2](https://en.wikipedia.org/wiki/Massachusetts_Route_2), [Hanscom Air Force Base](https://en.wikipedia.org/wiki/Hanscom_Air_Force_Base), which covers the start of the airfield, and [topographic maps](https://en.wikipedia.org/wiki/Topographic_map).",
     "copyright": "These maps were published in 1950 and are in the public domain. On its [copyright page](https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits), the U.S. Geological Survey says that its own data and information are \"considered to be in the U.S. Public Domain.\"\n\nThe placement of these maps over today's town, meaning the control points and the outline, is published in Allmaps. Allmaps [releases its public georeferencing data under CC0](https://allmaps.org/terms), so anyone may reuse the placement freely.\n\nThe maps are provided courtesy of the U.S. Geological Survey, Department of the Interior/USGS.",
     "source": {
@@ -109,44 +109,276 @@
           42.475868
         ],
         [
+          -71.300314,
+          42.475831
+        ],
+        [
           -71.29977,
           42.475758
         ],
         [
-          -71.296806,
+          -71.299128,
+          42.475593
+        ],
+        [
+          -71.297547,
+          42.475099
+        ],
+        [
+          -71.295794,
           42.474659
         ],
         [
-          -71.287122,
-          42.467413
+          -71.295275,
+          42.474567
         ],
         [
-          -71.286751,
-          42.466809
+          -71.294781,
+          42.474494
         ],
         [
-          -71.286256,
-          42.46476
+          -71.294238,
+          42.474439
         ],
         [
-          -71.286478,
-          42.463699
+          -71.29367,
+          42.474421
         ],
         [
-          -71.287144,
-          42.462986
+          -71.293028,
+          42.474421
         ],
         [
-          -71.288107,
-          42.462492
+          -71.29241,
+          42.474457
         ],
         [
-          -71.29433,
-          42.461085
+          -71.29078,
+          42.474694
         ],
         [
-          -71.295663,
-          42.461012
+          -71.289669,
+          42.474804
+        ],
+        [
+          -71.289175,
+          42.474858
+        ],
+        [
+          -71.288904,
+          42.474932
+        ],
+        [
+          -71.288632,
+          42.475023
+        ],
+        [
+          -71.287274,
+          42.475626
+        ],
+        [
+          -71.287052,
+          42.475699
+        ],
+        [
+          -71.286805,
+          42.475736
+        ],
+        [
+          -71.28641,
+          42.475772
+        ],
+        [
+          -71.28599,
+          42.475754
+        ],
+        [
+          -71.285545,
+          42.475717
+        ],
+        [
+          -71.285027,
+          42.475607
+        ],
+        [
+          -71.284533,
+          42.475461
+        ],
+        [
+          -71.284113,
+          42.475296
+        ],
+        [
+          -71.283767,
+          42.475095
+        ],
+        [
+          -71.283001,
+          42.474546
+        ],
+        [
+          -71.28226,
+          42.474143
+        ],
+        [
+          -71.281543,
+          42.473777
+        ],
+        [
+          -71.280506,
+          42.473411
+        ],
+        [
+          -71.280037,
+          42.47321
+        ],
+        [
+          -71.278135,
+          42.472203
+        ],
+        [
+          -71.277739,
+          42.471965
+        ],
+        [
+          -71.277492,
+          42.471764
+        ],
+        [
+          -71.277319,
+          42.471599
+        ],
+        [
+          -71.277122,
+          42.471361
+        ],
+        [
+          -71.276899,
+          42.471069
+        ],
+        [
+          -71.276751,
+          42.470739
+        ],
+        [
+          -71.276603,
+          42.470428
+        ],
+        [
+          -71.276479,
+          42.469843
+        ],
+        [
+          -71.276454,
+          42.469477
+        ],
+        [
+          -71.276454,
+          42.469093
+        ],
+        [
+          -71.276602,
+          42.468343
+        ],
+        [
+          -71.276725,
+          42.468032
+        ],
+        [
+          -71.276873,
+          42.467721
+        ],
+        [
+          -71.277095,
+          42.467392
+        ],
+        [
+          -71.277366,
+          42.467063
+        ],
+        [
+          -71.277761,
+          42.466642
+        ],
+        [
+          -71.278675,
+          42.465892
+        ],
+        [
+          -71.279662,
+          42.464905
+        ],
+        [
+          -71.281489,
+          42.463405
+        ],
+        [
+          -71.281736,
+          42.463076
+        ],
+        [
+          -71.282377,
+          42.46207
+        ],
+        [
+          -71.28255,
+          42.461869
+        ],
+        [
+          -71.282698,
+          42.461759
+        ],
+        [
+          -71.282945,
+          42.461631
+        ],
+        [
+          -71.283933,
+          42.461192
+        ],
+        [
+          -71.284476,
+          42.460991
+        ],
+        [
+          -71.284945,
+          42.460863
+        ],
+        [
+          -71.285488,
+          42.460772
+        ],
+        [
+          -71.286254,
+          42.460699
+        ],
+        [
+          -71.287242,
+          42.460681
+        ],
+        [
+          -71.290996,
+          42.460645
+        ],
+        [
+          -71.292749,
+          42.460682
+        ],
+        [
+          -71.294182,
+          42.460774
+        ],
+        [
+          -71.29512,
+          42.460774
+        ],
+        [
+          -71.296009,
+          42.460701
+        ],
+        [
+          -71.297367,
+          42.460501
         ],
         [
           -71.299368,
