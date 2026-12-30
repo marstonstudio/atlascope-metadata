@@ -36,6 +36,16 @@
       "minLength": 1,
       "description": "Subtitle used when no publisherShort applies, e.g. 'Aerial Imagery'."
     },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Optional sentence on what the layer shows, for the layer pickers. Plain text."
+    },
+    "category": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Optional kind of map, to group layers by in the layer pickers, e.g. 'Fire Insurance Maps'."
+    },
     "source": {
       "type": "object",
       "required": ["type", "url"],

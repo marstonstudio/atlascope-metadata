@@ -28,6 +28,8 @@
           "description": "Short publisher name shown as the layer subtitle."
         },
         "fallbackSubtitle": { "$ref": "defs.schema.json#/$defs/fallbackSubtitle" },
+        "description": { "$ref": "defs.schema.json#/$defs/description" },
+        "category": { "$ref": "defs.schema.json#/$defs/category" },
         "bibliographicEntry": { "$ref": "defs.schema.json#/$defs/bibliographicEntry" },
         "history": { "$ref": "defs.schema.json#/$defs/history" },
         "copyright": { "$ref": "defs.schema.json#/$defs/copyright" },

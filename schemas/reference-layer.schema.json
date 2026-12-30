@@ -18,6 +18,8 @@
         },
         "identifier": { "$ref": "defs.schema.json#/$defs/identifier" },
         "fallbackSubtitle": { "$ref": "defs.schema.json#/$defs/fallbackSubtitle" },
+        "description": { "$ref": "defs.schema.json#/$defs/description" },
+        "category": { "$ref": "defs.schema.json#/$defs/category" },
         "year": { "$ref": "defs.schema.json#/$defs/year" },
         "bibliographicEntry": { "$ref": "defs.schema.json#/$defs/bibliographicEntry" },
         "history": { "$ref": "defs.schema.json#/$defs/history" },
