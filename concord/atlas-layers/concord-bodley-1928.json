@@ -1,0 +1,149 @@
+{
+  "type": "Feature",
+  "properties": {
+    "identifier": "concord-bodley-1928",
+    "publisherShort": "Bodley",
+    "fallbackSubtitle": "Bodley Pictorial Map",
+    "description": "Redcoats, steam trains and golfers share a colorful drawing of the town's landmarks.",
+    "category": "Town Maps",
+    "year": "1928",
+    "history": "Helen Bodley drew this [pictorial map](https://en.wikipedia.org/wiki/Pictorial_map \"Wikipedia\"), and [Houghton Mifflin](https://en.wikipedia.org/wiki/Houghton_Mifflin_Harcourt \"Wikipedia\") of Boston published it in 1928. Maps like this one, made to amuse as well as to inform, [became popular in the United States in the 1920s](https://blogs.loc.gov/loc/2017/03/new-book-picturing-america-the-golden-age-of-pictorial-maps/ \"Library of Congress, on a history of pictorial maps\"). It is a drawing, not a survey. Most of its road crossings fall within about 50 yards of their true places, but the buildings and figures are drawn far larger than life.\n\n[![The whole sheet: the map of Concord in the middle, a title scene at the upper left, a smaller map at the lower right, and ten framed drawings down each side.](https://data.concordmapbook.org/images/concord-bodley-1928/whole-map.jpg)](https://www.digitalcommonwealth.org/search/commonwealth:3f463850m \"Leventhal Map & Education Center, the full-size scan\")\n\nThe map mixes several centuries. Colonists and British soldiers face each other at the [North Bridge](https://en.wikipedia.org/wiki/Old_North_Bridge \"Wikipedia\"), and [Samuel Prescott](https://en.wikipedia.org/wiki/Samuel_Prescott \"Wikipedia\") rides toward Concord with the alarm after [Paul Revere](https://en.wikipedia.org/wiki/Paul_Revere \"Wikipedia\") is captured. Nearby are the sights of 1928: steam trains, cars at White Pond, golfers at the Concord Country Club, [Emerson Hospital](https://en.wikipedia.org/wiki/Emerson_Hospital \"Wikipedia\") and the [Reformatory](https://en.wikipedia.org/wiki/Massachusetts_Correctional_Institution_%E2%80%93_Concord \"Wikipedia\"). Banners carry lines by [Ralph Waldo Emerson](https://en.wikipedia.org/wiki/Ralph_Waldo_Emerson \"Wikipedia\"), and a small cabin beside [Walden Pond](https://en.wikipedia.org/wiki/Walden_Pond \"Wikipedia\") is labeled \"Thoreau's Hut.\"\n\nThe whole sheet, pictured above, has twenty drawings of Concord landmarks down its sides. Here each drawing opens from a point on the map, at or near the place it shows. Some of the buildings, such as the Middlesex Hotel, were already gone in 1928.\n\nThe small map in the lower right corner is separate. It shows the bounds of the settlement in 1635, with the towns that later grew around it, and it does not line up with the land beneath it.\n\nThe title uses [Musketaquid](https://en.wikipedia.org/wiki/Concord,_Massachusetts \"Wikipedia\"), the Algonquian name for the area. The figure of a Native man beside it is a stereotype, not a portrait of the people who lived here. The map also marks a hill as the home of Tahattawan and [Squaw Sachem](https://en.wikipedia.org/wiki/Squaw_Sachem_of_Mistick \"Wikipedia\"), whom it calls the \"original owners of Concord.\"",
+    "bibliographicEntry": "[_A map of Concord, the old Musketaquid Plantation_](https://www.digitalcommonwealth.org/search/commonwealth:3f463850m) was drawn by Helen Bodley and published by Houghton Mifflin Company in 1928. It was georeferenced in [Allmaps](https://viewer.allmaps.org/?url=https%3A%2F%2Fannotations.allmaps.org%2Fimages%2F8ca8603bc0e67669) by Jonathan Marston. The twenty drawings are cut from the same sheet.\n\nSome of the histories in the points come from survey forms written for the Massachusetts Historical Commission. These forms describe a town's historic buildings and neighborhoods and the people connected with them. The Concord Free Public Library has put more than 700 [survey forms for Concord](https://sc.concordlibrary.org/collections/show/28) online.",
+    "copyright": "This map was published in 1928 and is in the public domain. A US copyright from that time could last at most 95 years, and this map's copyright ended by the end of 2023. The U.S. Copyright Office explains [how long copyright lasts](https://www.copyright.gov/circs/circ15a.pdf). The library's record for this scan says \"No known copyright restrictions. No known restrictions on use.\"\n\nThe placement of the map over today's town, meaning the control points and the outline, is published in Allmaps, which [releases its public georeferencing data](https://allmaps.org/terms) under the Creative Commons Zero (CC0) public domain dedication. Anyone may reuse the placement freely.\n\nThe scan is provided courtesy of the [Leventhal Map & Education Center at the Boston Public Library](https://www.leventhalmap.org).",
+    "source": {
+      "type": "tilejson",
+      "url": "https://data.concordmapbook.org/tiles/concord-bodley-1928/tileset.json"
+    },
+    "catalogPermalink": "https://www.digitalcommonwealth.org/search/commonwealth:3f463850m",
+    "heldBy": [
+      "Leventhal Map & Education Center at the Boston Public Library"
+    ],
+    "sponsors": [],
+    "points": {
+      "name": "1928 Pictorial Map",
+      "url": "https://data.concordmapbook.org/points/concord-bodley-1928.geojson"
+    },
+    "backgroundColor": "#eadfc0",
+    "backgroundOpacity": 0.6,
+    "outlineColor": "#3c2d1e"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -71.42915,
+          42.513306
+        ],
+        [
+          -71.284528,
+          42.509967
+        ],
+        [
+          -71.28474,
+          42.505815
+        ],
+        [
+          -71.284947,
+          42.505174
+        ],
+        [
+          -71.285604,
+          42.490082
+        ],
+        [
+          -71.285952,
+          42.484407
+        ],
+        [
+          -71.286443,
+          42.472794
+        ],
+        [
+          -71.286985,
+          42.466347
+        ],
+        [
+          -71.288351,
+          42.434074
+        ],
+        [
+          -71.288921,
+          42.425685
+        ],
+        [
+          -71.289005,
+          42.421162
+        ],
+        [
+          -71.289531,
+          42.412124
+        ],
+        [
+          -71.289723,
+          42.407577
+        ],
+        [
+          -71.434559,
+          42.409272
+        ],
+        [
+          -71.433724,
+          42.426448
+        ],
+        [
+          -71.433135,
+          42.436129
+        ],
+        [
+          -71.431575,
+          42.464521
+        ],
+        [
+          -71.430505,
+          42.483872
+        ],
+        [
+          -71.430245,
+          42.490001
+        ],
+        [
+          -71.431525,
+          42.491128
+        ],
+        [
+          -71.432488,
+          42.491667
+        ],
+        [
+          -71.432936,
+          42.492516
+        ],
+        [
+          -71.432926,
+          42.493614
+        ],
+        [
+          -71.432542,
+          42.494638
+        ],
+        [
+          -71.431697,
+          42.495522
+        ],
+        [
+          -71.430775,
+          42.496121
+        ],
+        [
+          -71.430088,
+          42.49626
+        ],
+        [
+          -71.42915,
+          42.513306
+        ]
+      ]
+    ]
+  }
+}
